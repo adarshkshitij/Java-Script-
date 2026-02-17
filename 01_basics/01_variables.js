@@ -5,7 +5,7 @@ accountCity = "Jaipur"
 let accountState;
 
 // accountId = 2 // not allowed
-
+// this is the test for checking git
 
 accountEmail = "hc@hc.com"
 accountPassword = "21212121"
